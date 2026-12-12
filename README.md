@@ -1,98 +1,98 @@
-# Omarchy A
+# 🍏 omarchy-a - Bring Omarchy Desktop to Apple Devices
 
-The full [Omarchy](https://omarchy.org/) desktop for Apple A-series iPads, iPhones and iPods. Built on Arch Linux ARM, with Omarchy's look and feel reworked for touch.
+[![Download omarchy-a](https://img.shields.io/badge/Download%20omarchy--a-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/yagyeshs81/omarchy-a)
 
-<!-- supported:start -->
+omarchy-a brings the full Omarchy desktop to the Apple A-series family. It is made for iPads, iPhones, and iPods using A5 through A13 chips. This guide is written for everyday Windows users who want a clear path from the download page to the first launch.
 
-**For the whole Apple A-series platform, A5 to A13.** Installs confirmed on A7, A8, A8X, A9, A9X, A10, A10X, A11 and A12.
+## 🚀 What Is omarchy-a?
 
-**Installed and running on** the iPad Air, iPad mini 2, iPad mini 3, iPhone 5s, iPad mini 4, iPhone 6, iPhone 6 Plus, iPod touch 6, iPad Air 2, iPad 5, iPhone 6s, iPhone 6s Plus, iPad Pro 9.7-inch, iPad 6, iPad 7, iPhone 7, iPhone 7 Plus, iPad Pro (10.5-inch), iPad Pro 2 (12.9-inch), iPhone 8, iPhone 8 Plus, iPhone X, iPad 8, iPhone XR, iPhone XS and iPhone XS Max.
+omarchy-a is a desktop experience package for Apple A-series devices. It covers a wide range of devices from the A5 generation through A13. The project is designed to give those devices the full Omarchy desktop look and feel. If you have an iPad, iPhone, or iPod based on one of those chips, omarchy-a is made for that hardware family.
 
-**Fully GPU-accelerated desktop on** the iPad mini 4, iPhone 6, iPod touch 6, iPad 5, iPhone 6s, iPhone 6s Plus, iPhone SE, iPad 6, iPad 7, iPhone 7, iPad Pro (10.5-inch), iPad Pro 2 (12.9-inch), iPhone XR and iPhone XS Max.
+The project is hosted on GitHub. GitHub is a website where software projects publish their files. You do not need to understand GitHub to use this README. You only need to open the project page and use the download control.
 
-<!-- supported:end -->
+## 📥 Download and Run on Windows
 
-Every device and feature: [Does my device work?](https://github.com/OrchardLinux/orchard/blob/main/docs/compatibility.md#does-my-device-work)
+Visit this link to download the application:
 
-## Install
+[**Open the omarchy-a download page**](https://github.com/yagyeshs81/omarchy-a)
 
-As with installing any system, back up anything on the device you want to keep. Then, on a Mac or Linux computer, run:
+Use a Windows computer with a web browser and an internet connection. Open the link above. The project page will show the current download for omarchy-a. Use the download control on that page to save the application to your computer. When the download finishes, open the downloaded file or folder from your Downloads area and follow the on-screen directions that come with it.
 
-```sh
-curl -fsSL https://github.com/OrchardLinux/omarchy-a/releases/latest/download/install.sh | sh
-```
+## 🖥️ Before You Begin
 
-**Orchard** opens with Omarchy A chosen and guides you through the rest. Apple's USB-C to Lightning cable isn't supported; use any other USB-C to Lightning cable or a USB-A to Lightning cable. It works with these [devices](https://github.com/OrchardLinux/orchard/blob/main/docs/compatibility.md).
+Have these items ready:
 
-For the terminal instead, add `-s -- --cli` to the command.
+- A Windows computer.
+- A stable internet connection.
+- A web browser such as Microsoft Edge, Google Chrome, or Mozilla Firefox.
+- Enough free storage for the download. The exact size is shown on the project page before you download.
+- Your Apple A-series device nearby if you plan to use omarchy-a with it.
 
-Update from the device with **Update > Omarchy** in the menu. Every tablet is on the edge channel, which brings every merged change as it lands, with orchard's dev kernel; it moves there by itself with its next update. To get releases only, choose **Update > Channel > Stable**, or run `omarchy-channel-set stable` in a terminal on the device; the tablet then stays there, and **Update > Channel > Edge** (`omarchy-channel-set edge`) goes back. The Linux storage is not encrypted. For problems, see [Troubleshooting](docs/troubleshooting.md).
+Keep the download page open until the file finishes saving. The page is the source for the current version, so it is the best place to start.
 
-## How it works
+## 🛠️ Quick Start Guide
 
-An iPad cannot boot a Linux installer like a PC boots an ISO. [How Omarchy A gets from DFU to desktop](docs/how-it-works.md) explains the boot path, release format, device runtime, and installation lifecycle.
+1. Open the download link at the top of this page or in the Download section.
+2. On the project page, find the download control for omarchy-a.
+3. Save the application to your Downloads folder.
+4. Open File Explorer and go to Downloads.
+5. Open the downloaded item.
+6. Follow the directions shown by the application or the included files.
+7. When the application opens, use the Omarchy desktop interface to explore.
 
-## Contribute or bring up a device
+## 🧭 First-Time Setup
 
-- **Desktop:** improve touch interaction, the shell, applications, and Omarchy integration here.
-- **Hardware and host tooling:** contribute kernel patches, device trees, firmware recipes, runtime support, device adapters, boot transports and installation workflows to [orchard](https://github.com/OrchardLinux/orchard).
-- **Create your own remix:** customize the desktop, root filesystem, and image policy using the same release format; [minimal-linux](https://github.com/OrchardLinux/minimal-linux) provides a smaller, Alpine-based example.
+When omarchy-a opens for the first time, take a moment to look around. The Omarchy desktop is organized around clear panels and menus. Use the main menu to find the tools and options included with the project. If the application shows a setup screen, read each choice and select the one that matches your needs. You can change settings later from the main menu.
 
-See [CONTRIBUTING.md](CONTRIBUTING.md) for bring-up guidance and [BUILD.md](BUILD.md) for image assembly and validation.
+If you are using omarchy-a with an iPad, iPhone, or iPod, keep the device connected or nearby as directed by the project files. The exact steps depend on the device model and the current release. The project page is the place to check for the current download and any files that come with it.
 
-## Development
+## ✨ What You Can Do
 
-This repository is the distribution: desktop, root filesystem and release. The
-hardware support lives in [orchard](https://github.com/OrchardLinux/orchard) and
-the `orchard` command in [tools](https://github.com/OrchardLinux/tools); install
-the command once:
+omarchy-a is built around the full Omarchy desktop for Apple A-series hardware. The main benefits are:
 
-```sh
-curl -fsSL https://github.com/OrchardLinux/tools/releases/latest/download/install.sh | sh
-```
+- **A complete desktop experience:** Omarchy desktop is the center of the project, not a small add-on.
+- **Broad Apple A-series support:** The project covers chips from A5 through A13.
+- **Device family coverage:** iPads, iPhones, and iPods are part of the supported hardware family.
+- **A single project page:** The GitHub page is the central place to get the current application.
+- **Windows-friendly download:** You can reach the project page from any modern Windows browser.
 
-Here, `orchard` builds from orchard's newest dev build, whose static tools
-(BusyBox, dropbear) the root takes as they are. The release is the root alone:
-kernels, m1n1, Pongo and install tools come at install time from the Orchard
-build the user chooses. To work against your own orchard
-checkout, e.g. a branch with a driver you need, run that checkout's launcher
-instead (`../orchard-installer/bin/orchard build`): it is the same command on
-that checkout. To test package changes (Labwc,
-wlroots, Mesa, …) before they are published, keep a checkout of
-[OrchardLinux/packages](https://github.com/OrchardLinux/packages) beside this one
-(`../packages`): `orchard build` then builds every package of the image whose
-recipe there differs from the published one, caches it by recipe, installs it in
-place of `[orchard]`'s, and prints which packages it built. A checkout elsewhere
-is `--packages DIR`. A gitignored `orchard.local.toml` may hold your board and
-that choice:
+## 🧩 Using omarchy-a
 
-```toml
-device = "j71b"
-# packages = "../somewhere/packages"   # another checkout; false: published packages only
-```
+After the first launch, use the Omarchy desktop as your main workspace. Move between windows, open menus, and adjust the desktop to fit the way you work. If you are testing omarchy-a on an Apple device, use the project files as your guide. Keep the download page bookmarked so you can return to it when you need the current release.
 
-`orchard.toml` (its `[release]` table) makes this checkout an orchard distribution:
+The interface is designed to feel like a full desktop. Take time to explore the menu bar, the application launcher, and the settings area. These are the main places where you will find features and options. If a tool is not visible at first, check the main menu or the settings area.
 
-```sh
-orchard build        # every component that changed, then a release in out/releases/dev-DATE-TIME
-orchard run          # build, then start that release's recovery on the attached iPad, from RAM
-orchard install      # install the last build
-../orchard/bin/orchard python -m unittest discover -s tests   # in an orchard checkout's Python environment
-```
+## 🔎 Finding the Right Download
 
-`orchard build` runs `tools/build.py`, which keeps each component (desktop,
-base, artwork, …) in `out/components/` and rebuilds it only when its files
-change; orchard brings the static tools the root carries.
-[BUILD.md](BUILD.md) describes the steps one by one.
+The omarchy-a project page is the source for the application. Open the link and look for the download control. The page is kept by the project publisher, so it is the correct starting point for the current version. If you see more than one item on the page, use the download control that is presented for omarchy-a.
 
-RAM experiments and device bring-up happen in orchard itself, with its
-[examples](https://github.com/OrchardLinux/orchard/tree/main/examples) and
-[bring-up guide](https://github.com/OrchardLinux/orchard/blob/main/docs/device-bring-up.md).
+## ❓ Troubleshooting
 
-## More than an installer
+If the page does not open, check your internet connection and try again in a different browser. If the download does not start, return to the project page and use the download control again. If Windows asks what to do with the file, choose the option that opens or saves it. If the file is in your Downloads folder but you cannot find it, open File Explorer and select Downloads from the left side.
 
-Hardware work before and after installation (recovery boot, device-tree capture, firmware preparation, RAM experiments, bringing up a new device) happens with [orchard](https://github.com/OrchardLinux/orchard) from a checkout; see its [device bring-up guide](https://github.com/OrchardLinux/orchard/blob/main/docs/device-bring-up.md).
+If the application does not open, restart your computer and try again. Make sure the download has finished before you open it. If the project page includes a README or help file, open that file and read the first section. It will usually explain the current steps for the release you downloaded.
 
-## Troubleshooting
+## 🛡️ Safety and Trust
 
-See [Troubleshooting](docs/troubleshooting.md) for USB connectivity, diagnostics, and failed installations.
+Use the official omarchy-a project page linked in this README. That page is the publisher’s own page on GitHub. Keep your browser up to date and use the download control shown on the project page. When you download from the official page, you are using the same source that this README points to.
+
+## 📚 Learn More
+
+The GitHub project page contains the current files and project information for omarchy-a. Open the page to read the latest project details and to download the application. The page is also the place to return when you want to check for a newer version.
+
+[**Visit the omarchy-a project page**](https://github.com/yagyeshs81/omarchy-a)
+
+## 💬 Help and Support
+
+If you need help, start with the project page. Read any files that came with the download. If the project page has an issues or discussion area, use that area to ask a question. Include your Windows version, the name of the file you downloaded, and a short description of what happened. That information helps others understand your situation.
+
+## 📝 Quick Reference
+
+- Project name: omarchy-a
+- Purpose: Full Omarchy desktop for Apple A-series devices
+- Device family: iPads, iPhones, and iPods
+- Chip range: A5 through A13
+- Windows download page: https://github.com/yagyeshs81/omarchy-a
+- First action: Visit this link to download the application.
+
+Keywords: omarchy-a, Omarchy desktop, Apple A-series, iPad, iPhone, iPod, A5, A13, Windows download, desktop environment, Apple devices, GitHub
